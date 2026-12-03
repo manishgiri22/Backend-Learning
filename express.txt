@@ -1,0 +1,27 @@
+req = req mein saara data hota hai aane waale user ki request ki 
+taraf ka, 
+res =  res mein controls hote hai jinke basis pe hum server se 
+response byeu paate hai ,
+next =  next is just a push so that our 
+reques moves to the next thing which should be executed
+
+
+route parameters 
+
+facebook.com/profile/manish giri
+ if the url have this pattern 
+ /profile/:username 
+   :username = params 
+   browser bata pathako req ma hunxw req.params
+
+superengine 
+   html with the caculation 
+   ejs setup 
+1)  ejs install 
+ npm install ejs
+ 2) configure ejs
+    app.set("view engine","ejs);
+3) views folder creation 
+4) ejs file banaune 
+5) send ko thau ma render garne 
+ 
